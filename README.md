@@ -2,6 +2,8 @@
 
 O foco deste projeto é demonstrar organização arquitetural, performance, testes automatizados, navegação escalável, cache local e boas práticas de UI em um catálogo que consome a API do Rick and Morty.
 
+Este é um projeto educacional não oficial, sem vínculo com os criadores, produtores ou detentores dos direitos de *Rick and Morty*. O projeto não reivindica propriedade intelectual sobre *Rick and Morty*, seus personagens, nomes, marcas ou demais elementos relacionados.
+
 ## Funcionalidades Atuais
 
 - Lista paginada de episódios, carregando 10 episódios por vez
@@ -126,6 +128,17 @@ Atualmente, esse arquivo contém a configuração da URL base da API.
 O app consome a API pública de Rick and Morty:
 
 - https://rickandmortyapi.com/documentation
+
+## Licenciamento
+
+O código-fonte deste projeto permanece licenciado sob a [licença MIT](LICENSE).
+
+As fontes distribuídas com o aplicativo são recursos de terceiros licenciados separadamente sob a SIL Open Font License, Version 1.1 (OFL-1.1), e **não estão cobertas pela licença MIT deste projeto**:
+
+- **Orbitron** — Copyright 2018 The Orbitron Project Authors, com o nome reservado "Orbitron". Consulte a [licença OFL-1.1 completa](assets/licenses/orbitron/OFL.txt) e o [projeto original](https://github.com/theleagueof/orbitron).
+- **Space Grotesk** — Copyright 2020 The Space Grotesk Project Authors. Consulte a [licença OFL-1.1 completa](assets/licenses/space_grotesk/OFL.txt) e o [projeto original](https://github.com/floriankarsten/space-grotesk).
+
+Os arquivos de licença também são incluídos nos assets do Flutter para acompanhar os pacotes distribuídos do aplicativo.
 
 ## Milestones e Issues
 
